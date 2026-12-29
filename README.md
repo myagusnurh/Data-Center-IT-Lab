@@ -7,7 +7,7 @@ Dokumentasi praktik mandiri, laporan *troubleshooting*, dan bukti verifikasi kre
 | Folder | Fokus Teknis | Status |
 | :--- | :--- | :--- |
 | [`01-networking-basics/`](./01-networking-basics/) | Segmentasi IPv4, DHCP, DNS, HTTP, SSH v2, *layered troubleshooting*, IPv6 *dual-stack* & SLAAC (Cisco Packet Tracer `9.0.1.0858`) | Selesai (3/3 Lab) |
-| [`02-ccna-ensa/`](./02-ccna-ensa/) | Penguatan jaringan (*Extended ACL* & *VTY SSH*), *single-area OSPFv2 failover* & pemantauan (CDP/LLDP, NTP, Syslog, TFTP), serta *Static NAT*, *PAT*, & *break-fix* router tepi (Cisco Packet Tracer `9.0.1.0858`, skala simulator) | Selesai (3/3 Lab) | | **Linux Essentials** | Cisco Networking Academy × NDG | 28 Des 2026 | Course Completed *(belum ada lab mandiri)* | `f16fdc46-ea44-4896-a77b-c2c35e7d00e5` | Fundamental OS Linux (Modules 1–18): navigasi filesystem, CLI, manajemen file/direktori & arsip, teks & Bash scripting dasar, konsep hardware/storage/jaringan dasar, keamanan sistem, user/group, ownership & permissions |
+| [`02-ccna-ensa/`](./02-ccna-ensa/) | Penguatan jaringan (*Extended ACL* & *VTY SSH*), *single-area OSPFv2 failover* & pemantauan (CDP/LLDP, NTP, Syslog, TFTP), serta *Static NAT*, *PAT*, & *break-fix* router tepi (Cisco Packet Tracer `9.0.1.0858`, skala simulator) | Selesai (3/3 Lab) |
 
 ## Kredensial & Sertifikat
 
@@ -15,7 +15,7 @@ Dokumentasi praktik mandiri, laporan *troubleshooting*, dan bukti verifikasi kre
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Cisco Networking Academy | Networking Basics (*student level credential*) | 18 Dec 2026 | `2ae46de3-503b-4dac-9280-4cf04cf6ff03` | Gradebook `96.33%` (578/600), Final Exam `98/100` | [Sertifikat NetAcad](https://www.netacad.com/recognitions/verify/2ae46de3-503b-4dac-9280-4cf04cf6ff03) · [Badge Credly](https://www.credly.com/badges/3f1e4818-26b7-45b3-a3d6-56186e32da7c) |
 | Cisco Networking Academy / Universitas Pamulang | CCNA: Enterprise Networking, Security, and Automation (ENSA) | 21 Sep 2026 | `9bf87745-9e48-44b9-9c37-f6f7961cbd1c` | Class Grades `94.6%` *(nama pada PDF sertifikat: Agus N.)* | [Sertifikat NetAcad](https://www.netacad.com/recognitions/verify/9bf87745-9e48-44b9-9c37-f6f7961cbd1c) · [Badge Credly](https://www.credly.com/badges/7cfb1003-d182-4d60-b476-c80d88164b4b) |
-| LPKKS Universitas Pamulang (FILKOM / Cisco) | Kredensial Mikro: Enterprise Networking, Security, and Automation (70 JP) | 30 Agu 2026 | No: `RIN-ENSA-26-0003-0474`<br/>Kode: `JIBXKH6NSNVPXQSN` | 14 Modul, seluruhnya Grade `A` (90–100) | [Verifikasi Kredensia](https://kredensia.id/verify/JIBXKH6NSNVPXQSN) | | **Linux Essentials** | Cisco Networking Academy × NDG | 28 Des 2026 | Course Completed *(belum ada lab mandiri)* | `f16fdc46-ea44-4896-a77b-c2c35e7d00e5` | Fundamental OS Linux (Modules 1–18): navigasi filesystem, CLI, manajemen file/direktori & arsip, teks & Bash scripting dasar, konsep hardware/storage/jaringan dasar, keamanan sistem, user/group, ownership & permissions |
+| LPKKS Universitas Pamulang (FILKOM / Cisco) | Kredensial Mikro: Enterprise Networking, Security, and Automation (70 JP) | 30 Agu 2026 | No: `RIN-ENSA-26-0003-0474`<br/>Kode: `JIBXKH6NSNVPXQSN` | 14 Modul, seluruhnya Grade `A` (90–100) | [Verifikasi Kredensia](https://kredensia.id/verify/JIBXKH6NSNVPXQSN) |
 
 ## Catatan Keamanan & Privasi
 
